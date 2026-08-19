@@ -101,7 +101,7 @@
   // path (desktop and mobile alike) so behavior is identical on both.
   function startFromBeginning(onRejected){
     function resetAndPlay(){
-      audio.currentTime = 0;
+      audio.currentTime = 40;
       play(onRejected);
     }
     // readyState >= 1 (HAVE_METADATA) means duration/seekable info is
